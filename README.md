@@ -36,6 +36,8 @@ install skips.
 ```
 
 Then quit Sweep and move it to the Trash. Its settings are in `~/.config/sweep`.
+The limits it set for Xcode's and Gradle's caches, and git maintenance for your
+repos, stay as they are.
 
 ---
 
